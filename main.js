@@ -88,31 +88,6 @@ form.addEventListener("submit", function(event) {
   }
 
 });
-/* What Your Teacher Is Testing
-
-This assignment checks if you understand:
-
-getElementById
-
-querySelector
-
-querySelectorAll
-
-createElement
-
-classList
-
-appendChild
-
-addEventListener
-
-form handling
-
-isNaN()
-
-textContent
-
-innerHTM */
 
 
 
